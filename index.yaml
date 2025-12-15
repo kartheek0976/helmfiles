@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  priyanka:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-12-15T07:20:27.491111443Z"
+    description: A Helm chart for Kubernetes
+    digest: 161b3909c4b98fe6629548b99846c539ff204ea9d8a0f466176c9bd73c6715c9
+    name: priyanka
+    type: application
+    urls:
+    - priyanka-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-12-15T07:20:27.49068263Z"
